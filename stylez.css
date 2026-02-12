@@ -1,0 +1,73 @@
+.education-section
+{
+    background-image: url("back.webp");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 20px;
+}
+
+.education-container
+{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.edu-card
+{
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    color: white;
+    padding: 25px;
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.edu-card:hover
+{
+    transform: translateY(-10px);
+}
+
+.edu-card h2
+{
+    margin-bottom: 5px;
+}
+
+.edu-card h3
+{
+    margin-top: 0;
+    color: #e0f2fe;
+}
+
+.college
+{
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.score
+{
+    margin-top: 10px;
+    font-weight: bold;
+    color: #bbf7d0;
+}
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Buttons */
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+}

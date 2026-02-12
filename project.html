@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Projects - Gokul</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="profile">
+            <h1>Gokul G</h1>
+            <p>Java Full Stack Developer</p>
+        </div>
+
+        <nav class="nav-buttons">
+            <a href="index.html" class="btn">Home</a>
+            
+            <a href="index.html#contact" class="btn">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="projects-section">
+
+    <h1 class="title">My Projects</h1>
+
+    <div class="slider-container">
+
+        
+
+        <div class="slider">
+
+            <!-- Project 1 -->
+            <div class="card">
+                <div class="card-inner">
+
+                    <div class="card-front">
+                        <h2>Art Gallery Management System</h2>
+                        
+                    </div>
+
+                    <div class="card-back">
+                    
+                        <p>
+                            Full Stack Java project using Java, MySQL.
+                            Includes user login, admin dashboard,
+                            artwork management and database integration.
+                        </p>
+<br>
+                         <a href="https://gokul2910.github.io/Art_Gallery_Management_System/login.html"
+               target="_blank"
+               class="demo-btn">
+               Redirect to Live project!
+            </a>
+                        
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Project 2 -->
+            <div class="card">
+                <div class="card-inner">
+
+                    <div class="card-front">
+                        <h2>Indian Festival Guide</h2>
+                        
+                    </div>
+
+                    <div class="card-back">
+                       
+                        <p>
+                         Responsive HTML, CSS project showing Indian festivals descriptions
+                    with responsive design and cards images.
+                        </p>
+
+ <a href="https://gokul2910.github.io/Indian-Festival-Guide/"
+   target="_blank"
+   class="demo-btn">
+   Redirect to Live Project
+</a>
+
+                    
+
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+      
+
+    </div>
+
+</section>
+
+<script>
+
+let index = 0;
+
+function moveSlide(direction)
+{
+    const slider = document.querySelector(".slider");
+    const cards = document.querySelectorAll(".card");
+
+    index += direction;
+
+    if(index < 0)
+        index = cards.length - 1;
+
+    if(index >= cards.length)
+        index = 0;
+
+    slider.style.transform = `translateX(-${index * 100}%)`;
+}
+
+</script>
+
+</body>
+</html>
